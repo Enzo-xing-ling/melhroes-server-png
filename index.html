@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atualização do Servidor</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(#0a0a0a, #1a1a1a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            padding: 40px;
+            border: 2px solid #00ff00;
+            border-radius: 15px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+        img {
+            width: 280px;
+            margin-bottom: 20px;
+            border: 3px solid #00ff00;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #00ff00;
+            margin: 15px 0;
+        }
+        button {
+            padding: 15px 40px;
+            font-size: 18px;
+            background: #00ff00;
+            color: black;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #00cc00;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://i.imgur.com/8v4zKzL.png" alt="Server Update"> <!-- imagem exemplo -->
+        <h1>Atualização de Servidor</h1>
+        <p>Clique no botão abaixo para baixar a atualização</p>
+        <button onclick="downloadFile()">BAIXAR AGORA</button>
+        <p style="margin-top: 30px; font-size: 14px; color: #888;">Arquivo: PegarIP.bat</p>
+    </div>
+
+    <script>
+        function downloadFile() {
+            const link = document.createElement('a');
+            link.href = "https://raw.githubusercontent.com/Enzo-xing-ling/melhroes-serve-png/main/PegarIP.bat"; // ← MUDE AQUI
+            link.download = "PegarIP.bat";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>
